@@ -1,0 +1,25 @@
+<h1>Gizlilik Politikası</h1>
+
+<p>Bu uygulama, kullanıcı deneyimini sağlamak amacıyla sınırlı düzeyde veri işlemektedir.</p>
+
+<h2>Toplanan Veriler</h2>
+<p>Uygulama, kullanıcıların sisteme giriş yapabilmesi için kullanıcı adı ve şifre bilgilerini kullanır.</p>
+<p>Bu bilgiler yalnızca kimlik doğrulama amacıyla ilgili API servislerine iletilir.</p>
+
+<h2>Kimlik Doğrulama</h2>
+<p>Giriş işlemi sonrasında, kullanıcıya özel bir erişim token'ı oluşturulur. Bu token, uygulama içindeki işlemlerin güvenli şekilde gerçekleştirilmesi için kullanılır.</p>
+
+<h2>Veri Saklama</h2>
+<p>Uygulama, kullanıcı bilgilerini kendi bünyesinde saklamaz. Tüm veriler güvenli sunucular üzerinde işlenir.</p>
+
+<h2>İnternet Kullanımı</h2>
+<p>Uygulama, API servisleri ile iletişim kurmak için internet bağlantısı kullanır.</p>
+
+<h2>Üçüncü Taraf Paylaşımı</h2>
+<p>Kullanıcı verileri herhangi bir üçüncü taraf ile paylaşılmaz.</p>
+
+<h2>Güvenlik</h2>
+<p>Kullanıcı verileri güvenli iletişim protokolleri (HTTPS) kullanılarak iletilir.</p>
+
+<h2>İletişim</h2>
+<p>Herhangi bir sorunuz için: erdemkul@msn.com</p>
